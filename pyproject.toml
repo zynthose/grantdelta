@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grantdelta"
+version = "0.1.0"
+description = "Review changes to bound Kubernetes RBAC permissions offline"
+requires-python = ">=3.11"
+dependencies = ["PyYAML>=6.0.2,<7"]
+readme = "README.md"
+
+[project.scripts]
+grantdelta = "grantdelta.cli:main"
+
+[tool.setuptools]
+packages = ["grantdelta"]
